@@ -29,6 +29,7 @@ An Arduino fan that speeds up and slows down on its own to hold a set temperatur
 ```
 python/     Thermal model and PI controller simulation
 arduino/    PI controller sketch
+cad/        SolidWorks models and print-ready STLs for the enclosure
 ```
 
 ## Roadmap
